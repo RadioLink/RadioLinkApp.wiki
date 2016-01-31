@@ -5,6 +5,7 @@ RadioLink(ラジオリンク)はシンプルな操作で多人数と通話する
 - Nifty Cloud mBaaS を利用したセッション制御
 
 ## Google Play  
+Android端末で試したい場合は、こちらのリンクからダウンロードする事ができます。  
 [RadioLink](https://play.google.com/store/apps/details?id=jp.tf_web.radiolink)  
 
 ## Nifty Cloud mBaaS を利用したセッション制御方法ついて
