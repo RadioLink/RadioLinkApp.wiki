@@ -1,1 +1,21 @@
-Welcome to the RadioLinkApp wiki!
+# RadioLinkとは？
+RadioLink(ラジオリンク)はシンプルな操作で多人数と通話する事ができるP2P VoIP通話アプリです。以下の機能を調査して実装しています。
+- STUNでのIPアドレス,ポート解決
+- UDP hole punchingでのNAT超え
+- 独自プロトコルでのVoIP
+- Nifty Cloud mBaaS を利用したセッション制御
+
+## Google Play  
+[RadioLink](https://play.google.com/store/apps/details?id=jp.tf_web.radiolink)  
+
+## Nifty Cloud mBaaS を利用したセッション制御方法ついて
+- mBaaS でのDB操作
+- 実装内容
+
+## STUNについて
+- JSTUN 利用方法
+- 実装内容
+
+## VoIPプロトコルについて
+- パケットフォーマット
+- 実装内容
