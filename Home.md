@@ -1,5 +1,5 @@
 # RadioLinkとは？
-RadioLink(ラジオリンク)はシンプルな操作で多人数と通話する事ができるP2P VoIP通話アプリです。以下の機能を調査して実装しています。
+RadioLink(ラジオリンク)はシンプルな操作で多人数と通話する事ができるP2P VoIP通話アプリです。以下の機能についてWikiに記載します。
 - STUNでのIPアドレス,ポート解決,UDP hole punchingでのNAT超え
 - 独自プロトコルでのVoIP
 - Nifty Cloud mBaaS を利用したセッション制御
